@@ -1,0 +1,30 @@
+# ABIDE data are downloaded by the scripts and are not redistributed here
+fMRI/
+sMRI/
+phenotypic/*
+!phenotypic/phenotypic_image_quality/
+phenotypic/phenotypic_image_quality/*
+!phenotypic/phenotypic_image_quality/subject_IDs.txt
+
+# benchmark outputs (predictions contain subject IDs; regenerate with the scripts)
+benchmark/results/
+benchmark/results_smoke/
+
+# LaTeX build files
+paper/supplementary/supplementary.tex
+paper/supplementary/figures/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

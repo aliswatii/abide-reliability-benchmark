@@ -1,0 +1,9 @@
+# Python >= 3.9
+numpy>=1.23
+scipy>=1.9
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.6
+# PyTorch is needed for every model except the SVM. Install the build that matches
+# your GPU/CUDA from https://pytorch.org (the paper used a CUDA 12.6 build).
+torch>=2.0
