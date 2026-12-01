@@ -91,9 +91,6 @@ paper/supplementary/
 reproduce_all.bat / .sh      full pipeline
 ```
 
-## Compute
-
-The paper used one NVIDIA GeForce GTX 1050 (4 GB). The full set of 592 runs takes several days on that GPU. The SVM runs work on the CPU, and PyTorch is not needed for them.
 
 ## Citation
 
