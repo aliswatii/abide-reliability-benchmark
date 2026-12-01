@@ -1,6 +1,6 @@
 # Accuracy Without Reliability
 
-Code for the paper **"Accuracy Without Reliability: Uncertainty Quantification and Data Leakage in Multimodal Autism MRI Classification"** ([Author Name], submitted).
+ **"Accuracy Without Reliability: Uncertainty Quantification and Data Leakage in Multimodal Autism MRI Classification"** (Dr Haider Ali, submitted).
 
 The repository is a leakage-free benchmark for autism classification on ABIDE I (871 participants, 20 sites) using resting-state functional connectivity (fMRI) and FreeSurfer morphometry (sMRI). It contains:
 
